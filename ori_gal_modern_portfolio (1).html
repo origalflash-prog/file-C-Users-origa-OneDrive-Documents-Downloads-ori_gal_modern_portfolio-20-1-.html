@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ori Gal | Corporate Finance Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif;scroll-behavior:smooth}
+body{background:#f4f6f9;color:#1f2937}
+nav{position:fixed;width:100%;top:0;background:#ffffff;border-bottom:1px solid #e5e7eb;display:flex;justify-content:space-between;align-items:center;padding:18px 8%;z-index:1000}
+nav h2{color:#111827;font-weight:800;letter-spacing:.5px}
+nav ul{list-style:none;display:flex;gap:30px}
+nav a{text-decoration:none;color:#374151;font-weight:500;transition:.3s}
+nav a:hover{color:#1d4ed8}
+section{padding:120px 8% 90px;min-height:100vh}
+.hero{text-align:center;max-width:900px;margin:auto}
+.hero h1{font-size:3rem;font-weight:800;color:#111827;opacity:0;transform:translateY(30px);animation:fadeUp 1s ease forwards}
+.hero h1 span{color:#1d4ed8}
+.hero p{margin-top:20px;font-size:1.1rem;color:#4b5563;opacity:0;transform:translateY(30px);animation:fadeUp 1s ease .3s forwards}
+.btn{margin-top:30px;padding:12px 28px;border:none;border-radius:6px;background:#1d4ed8;color:white;font-weight:600;cursor:pointer;transition:.3s;text-decoration:none;display:inline-block}
+.btn:hover{background:#1e40af}
+.section-title{font-size:2rem;margin-bottom:40px;color:#111827;font-weight:700;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px}
+.card{background:white;padding:30px;border-radius:8px;border:1px solid #e5e7eb;transition:.3s;opacity:0;transform:translateY(30px)}
+.card.visible{opacity:1;transform:translateY(0);transition:all .8s ease}
+.card:hover{box-shadow:0 10px 25px rgba(0,0,0,.08)}
+.card h3{margin-bottom:10px;color:#111827}
+.card p{color:#4b5563;font-size:.95rem;line-height:1.5}
+.skills-container{max-width:800px;margin:auto}
+.skill{margin-bottom:25px}
+.skill-title{display:flex;justify-content:space-between;margin-bottom:8px;font-weight:600}
+.progress-bar{width:100%;height:10px;background:#e5e7eb;border-radius:20px;overflow:hidden}
+.progress{height:100%;width:0;background:#1d4ed8;border-radius:20px;transition:width 1.5s ease}
+.contact-box{background:white;padding:40px;border-radius:8px;border:1px solid #e5e7eb;max-width:500px;margin:auto}
+.contact-box p{margin-bottom:12px;color:#374151}
+footer{text-align:center;padding:30px;background:#111827;color:#d1d5db}
+@keyframes fadeUp{to{opacity:1;transform:translateY(0)}}
+</style>
+</head>
+<body>
+
+<nav>
+<h2>Ori Gal</h2>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section id="home" class="hero">
+<h1>Ori <span>Gal</span></h1>
+<p>Finance-focused college student with hands-on experience in operations management, customer service, and organizational leadership. Strong analytical mindset with a commitment to efficiency, accountability, and professional growth.</p>
+<a href="#experience" class="btn">View Experience</a>
+</section>
+
+<section id="experience">
+<h2 class="section-title">Professional Experience</h2>
+<div class="grid">
+<div class="card">
+<h3>Publix — Grocery Replenishment Specialist</h3>
+<p><em>August 2022 – Present | Davie, FL</em></p>
+<p>Maintain inventory control standards, support merchandising strategy, and deliver high-quality customer service in a performance-driven retail environment.</p>
+</div>
+<div class="card">
+<h3>Finish Line Factory — Operations Manager</h3>
+<p><em>October 2022 – August 2024 | Davie, FL</em></p>
+<p>Directed fulfillment and logistics operations, enhanced workflow efficiency, and ensured consistent customer satisfaction through structured team coordination.</p>
+</div>
+<div class="card">
+<h3>Off The Wall — Party Host / Cashier</h3>
+<p><em>January 2021 – August 2022 | Davie, FL</em></p>
+<p>Managed transactions, resolved service issues, and upheld operational standards within a fast-paced customer service setting.</p>
+</div>
+<div class="card">
+<h3>Formula 1 & SCCA — Flag Marshal</h3>
+<p><em>2021 – Present | Miami, FL</em></p>
+<p>Ensure compliance with safety regulations and support high-performance event operations within regulated motorsport environments.</p>
+</div>
+</div>
+</section>
+
+<section id="skills">
+<h2 class="section-title">Core Competencies</h2>
+<div class="skills-container">
+<div class="skill">
+<div class="skill-title"><span>Operations Management</span><span>90%</span></div>
+<div class="progress-bar"><div class="progress" data-width="90%"></div></div>
+</div>
+<div class="skill">
+<div class="skill-title"><span>Financial & Business Awareness</span><span>85%</span></div>
+<div class="progress-bar"><div class="progress" data-width="85%"></div></div>
+</div>
+<div class="skill">
+<div class="skill-title"><span>Customer Service Excellence</span><span>95%</span></div>
+<div class="progress-bar"><div class="progress" data-width="95%"></div></div>
+</div>
+<div class="skill">
+<div class="skill-title"><span>Team Leadership</span><span>88%</span></div>
+<div class="progress-bar"><div class="progress" data-width="88%"></div></div>
+</div>
+<div class="skill">
+<div class="skill-title"><span>Problem Solving & Analysis</span><span>87%</span></div>
+<div class="progress-bar"><div class="progress" data-width="87%"></div></div>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<h2 class="section-title">Contact Information</h2>
+<div class="contact-box">
+<p><strong>Name:</strong> Ori Gal</p>
+<p><strong>Phone:</strong> 954-552-2781</p>
+<p><strong>Email:</strong> origalflash@gmail.com</p>
+<p><strong>Location:</strong> Plantation, FL</p>
+</div>
+</section>
+
+<footer>
+© 2026 Ori Gal | Corporate Finance Portfolio
+</footer>
+
+<script>
+const cards = document.querySelectorAll('.card');
+const progressBars = document.querySelectorAll('.progress');
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      entry.target.classList.add('visible');
+      if(entry.target.classList.contains('progress')){
+        entry.target.style.width = entry.target.getAttribute('data-width');
+      }
+    }
+  });
+},{threshold:0.2});
+
+cards.forEach(card => observer.observe(card));
+progressBars.forEach(bar => observer.observe(bar));
+</script>
+
+</body>
+</html>
